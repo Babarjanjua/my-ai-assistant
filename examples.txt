@@ -1,0 +1,111 @@
+Multi-Capability AI Assistant - Example Interactions
+
+==================================================
+1. Calculator Tool
+==================================================
+
+User:
+What is 25 * 20?
+
+Assistant:
+The result of 25 * 20 is 500.
+
+
+==================================================
+2. Weather Tool
+==================================================
+
+User:
+What is the weather in Lahore?
+
+Assistant:
+The current weather in Lahore is:
+- Temperature: 29°C
+- Feels like: 30°C
+- Humidity: 51%
+- Condition: Overcast clouds
+
+
+==================================================
+3. Web Search Tool
+==================================================
+
+User:
+Search latest AI news
+
+Assistant:
+Here are some latest AI-related results:
+1. AI at Meta Blog
+2. Reuters Artificial Intelligence News
+3. Artificial Intelligence News
+
+
+==================================================
+4. Data Analyzer Tool
+==================================================
+
+User:
+Analyze these numbers: 10, 20, 30, 40
+
+Assistant:
+Count: 4
+Sum: 100
+Average: 25
+Maximum: 40
+Minimum: 10
+
+
+==================================================
+5. Smart Summarizer
+==================================================
+
+User:
+Summarize this: Artificial intelligence is transforming healthcare by helping doctors analyze medical images, predict patient risks, automate administrative work, and support clinical decision-making. These tools can improve efficiency, reduce workload, and help healthcare teams provide faster and more accurate care.
+
+Assistant:
+Summary:
+Artificial intelligence is transforming healthcare by supporting medical image analysis, risk prediction, administrative automation, and clinical decision-making. These tools improve efficiency, reduce workload, and support faster, more accurate care.
+
+Analytics:
+- Original word count: 38
+- Summary word count: 29
+- Reduction: 23.68%
+- Summary length: medium
+
+
+==================================================
+6. Enhanced Email Writer
+==================================================
+
+User:
+Write a formal email requesting a meeting with my manager to discuss project progress.
+
+Assistant:
+Subject: Request for Meeting to Discuss Project Progress
+
+Email Body:
+Dear [Manager's Name],
+
+I hope this message finds you well. I would like to request a meeting at your convenience to discuss the progress of our current project.
+
+Please let me know a suitable time for you.
+
+Best regards,
+[Your Name]
+
+
+==================================================
+7. Chat Assistant with Memory
+==================================================
+
+User:
+My name is Babar.
+
+Assistant:
+Nice to meet you, Babar!
+
+User:
+What is my name?
+
+Assistant:
+Your name is Babar.
